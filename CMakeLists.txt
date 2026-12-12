@@ -40,6 +40,7 @@ file(GLOB GHOSTCOMP_GENERATED_SOURCES CONFIGURE_DEPENDS
 add_executable(ghostcomp
     runtime/src/main.cpp
     runtime/src/ghostrider_overrides.cpp
+    runtime/src/ghostrider_overrides_sles54317.cpp
     ${GHOSTCOMP_GENERATED_SOURCES}
 )
 
@@ -70,6 +71,7 @@ if(GHOSTCOMP_UNITY_BUILD)
     set_source_files_properties(
         runtime/src/main.cpp
         runtime/src/ghostrider_overrides.cpp
+        runtime/src/ghostrider_overrides_sles54317.cpp
         "${GHOSTCOMP_GENERATED_DIR}/register_functions.cpp"
         PROPERTIES SKIP_UNITY_BUILD_INCLUSION TRUE
     )
