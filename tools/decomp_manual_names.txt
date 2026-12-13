@@ -1,0 +1,43 @@
+# Curated names for tools/decomp_names.py ("hexaddr name"; these win over automatic names).
+# Source: the port notes (context/04-pal-sles54317-notes.md) and reading the decompiled C. Keep one function per line.
+
+# Game core library (0x261000-0x268000)
+002616f0 InternString
+00262ea8 ClassRegistry_Register
+00262460 ClassRegistry_Unregister
+00263ba8 DeleteIfFlag
+00266e68 operator_new
+00266d88 operator_delete
+0038b57c memset
+0025a6a8 LoadLocalizedStrings
+0025a800 SetLanguage
+
+# UI
+0021f040 LanguageSelectScreen::Enter
+0021f1d8 LanguageSelectButton::OnSelect
+001b7530 IsLanguageChosen
+0020fc58 MenuItem_DrawText
+002100a0 MenuItem_TextColour
+
+# RenderWare Graphics 3.7 / sky2 driver
+002e5c78 RwV3dNormalize
+002f37f8 RwSky2_DmaManagerProcessQueue
+002f4450 RwSky2_DmaWaitQueueEmpty
+002936a0 sqrtf_game
+
+# Bink (RAD)
+002922a0 RadTimerRead
+00295030 RadAudioMix
+002911e8 BinkSifHandler
+00290c08 BinkWaitIopReady
+002933d8 RadFftSinTable
+002936c8 RadFftCosTable
+
+# RenderWare Audio (EE side, RPC to RWA.IRX)
+0036bd60 RwaRpcSend
+0036db30 RwaRpcAsyncCmd14
+00361b00 RwaWaitDeviceIdle
+
+# SDK pieces found by hand
+0039cdc0 _sceSifSendCmd
+00358008 Vu0MicrocodeUpload
